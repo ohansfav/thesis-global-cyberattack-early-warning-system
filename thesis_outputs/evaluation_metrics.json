@@ -1,9 +1,0 @@
-{
-  "roc_auc": 0.9975732045147553,
-  "pr_auc": -0.8028684659459243,
-  "f1": 0.9253731343283582,
-  "precision": 0.8611111111111112,
-  "recall": 1.0,
-  "top_5_percent_precision": 0.4305555555555556,
-  "avg_early_detection_lead_days": -18.0
-}
